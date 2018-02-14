@@ -26,7 +26,7 @@
 - `fHTMB` : fraction of high treshold hits
 - `PHF` : precision hit fraction (I like saying fraction of precision hits but hey..)
 
-## Hit level:
+## Hit level (arrays of length 40, filled to the end with 99999 if needed):
 - `hit_bitPattern` : the bit pattern as an unsigned long int
 - `hit_HTMB` : if the hit is high threshold
 - `hit_gasType` : the hit gasType
