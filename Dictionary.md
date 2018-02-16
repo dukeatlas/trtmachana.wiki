@@ -11,7 +11,7 @@
 - `eta` : track eta
 - `phi` : track phi
 - `eProbHT` : electron probability from the HT tool
-- `nTRThits` : number of TRT hits from the xAOD TrackSummary (precision + tube) (no outliers!)
+- `nTRThits` : number of TRT hits from the xAOD TrackSummary (precision + tube) (no outliers!) (See below)
 - `nTRThitsMan` : number of TRT counted from hit container loop
 - `nTRTouts` : number of TRT outliers from the xAOD TrackSummary (outlier hits (outside of straw))
 - `nArhits` : number of Argon hits from the xAOD TrackSummary
@@ -45,3 +45,11 @@
 - `hit_rTrkWire` : distance between track in straw and the wire in straw
 - `hit_L` : length of the track in the straw
 - `hit_ZR` : "ZR" calculation
+
+## Description of type of hits
+
+- precision: reco track is inside the straw that has the hit with good residual
+- tube: reco track is inside the straw that has the hit with bad residual
+- outlier: reco track is outside of the straw by the hit still contributes to the track.
+
+See here for more details: https://twiki.cern.ch/twiki/bin/view/Atlas/TrtSoftwareDefinitions
