@@ -11,9 +11,9 @@
 - `eta` : track eta
 - `phi` : track phi
 - `eProbHT` : electron probability from the HT tool
-- `nTRThits` : number of TRT hits from the xAOD TrackSummary
+- `nTRThits` : number of TRT hits from the xAOD TrackSummary (precision + tube) (no outliers!)
 - `nTRThitsMan` : number of TRT counted from hit container loop
-- `nTRTouts` : number of TRT outliers from the xAOD TrackSummary
+- `nTRTouts` : number of TRT outliers from the xAOD TrackSummary (outlier hits (outside of straw))
 - `nArhits` : number of Argon hits from the xAOD TrackSummary
 - `nXehits` : number of Xenon hits from the xAOD TracksSummary
 - `nHThitsMan` : number of HT hits counted from hit container iteration
