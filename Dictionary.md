@@ -31,7 +31,7 @@
 - `hit_bitPattern` : the bit pattern as an unsigned long int
 - `hit_HTMB` : if the hit is high threshold
 - `hit_gasType` : the hit gasType
-- `hit_bec` : barrel (-1/1) or end cap (2)
+- `hit_bec` : barrel (-1/1) or end cap (-2/2)
 - `hit_layer` : module layer
 - `hit_strawlayer` : layer in the module
 - `hit_strawnumber` : straw number
